@@ -44,7 +44,7 @@ DVSCIFAR10_MEAN_16 = [0.3290, 0.4507]
 DVSCIFAR10_STD_16 = [1.8398, 1.6549]
 
 # DATA_DIR = '/mnt/home/hexiang/datasets/'
-DATA_DIR = '/mnt/data/datasets/'
+DATA_DIR = '/home/ankit.shaw/workspace/S-CMRL/data/'
 # DATA_DIR = '/home/hexiang/data/'
 
 DEFAULT_CROP_PCT = 0.875

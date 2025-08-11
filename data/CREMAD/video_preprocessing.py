@@ -48,7 +48,7 @@ class videoReader(object):
 
 
 class CRAMED_dataset(object):
-    def __init__(self, path_to_dataset = '/home/hexiang/data/datasets/CREMA-D/', frame_interval=1, frame_kept_per_second=1):
+    def __init__(self, path_to_dataset = './data/CREMA-D/', frame_interval=1, frame_kept_per_second=1):
         self.path_to_video = os.path.join(path_to_dataset, 'VideoFlash')
         self.path_to_audio = os.path.join(path_to_dataset, 'AudioWAV')
         self.frame_kept_per_second = frame_kept_per_second
@@ -72,5 +72,5 @@ class CRAMED_dataset(object):
             self.videoReader.video2frame_update(frame_save_path=save_dir)
 
 
-cramed = CRAMED_dataset()
+cramed = CRAMED_dataset(path_to_dataset="./data/CREMA-D", frame_kept_per_second=1)
 cramed.extractImage()

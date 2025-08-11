@@ -7,7 +7,7 @@ import random
 
 # 数据路径
 data_root = "./data/"
-output_root = "/home/hexiang/data/CREMA-D/processed_dataset"
+output_root = "./data/CREMA-D/processed_dataset"
 
 # 创建输出目录结构
 categories = ['NEU', 'HAP', 'SAD', 'FEA', 'DIS', 'ANG']
@@ -73,8 +73,8 @@ def process_dataset(args, mode='train'):
 # 执行处理
 class Args:
     dataset = 'CREMAD'
-    visual_path = "/mnt/home/hexiang/datasets/CREMA-D/"
-    audio_path = "/mnt/home/hexiang/datasets/CREMA-D/AudioWAV/"
+    visual_path = "./data/CREMA-D"
+    audio_path = "./data/CREMA-D/AudioWAV/"
     fps = 1
 
 args = Args()

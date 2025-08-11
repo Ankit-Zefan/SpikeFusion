@@ -1,11 +1,19 @@
 import argparse
 import time
 
+try:
+    from timm.models import (load_checkpoint, create_model, resume_checkpoint, register_model, convert_splitbn_model)
+except ImportError:
+    from timm.models import (load_checkpoint, create_model, resume_checkpoint, register_model)
+    def convert_splitbn_model(model):
+        return model
+
+
 import timm.models
 import yaml
 import os
 import sys
-sys.path.append("/mnt/home/hexiang/S-CMRL/")
+sys.path.append("/S-CMRL/")
 
 import random as buildin_random
 import logging
@@ -33,7 +41,6 @@ import torchvision.utils
 from torch.nn.parallel import DistributedDataParallel as NativeDDP
 
 from timm.data import ImageDataset, create_loader, resolve_data_config, Mixup, FastCollateMixup, AugMixDataset
-from timm.models import load_checkpoint, create_model, resume_checkpoint, convert_splitbn_model, register_model
 from timm.utils import *
 from timm.loss import LabelSmoothingCrossEntropy, SoftTargetCrossEntropy, JsdCrossEntropy
 from timm.optim import create_optimizer

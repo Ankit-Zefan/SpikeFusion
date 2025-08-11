@@ -16,7 +16,7 @@ for snr in snr_list:
     }
 
     # Loading the image
-    file_path = "/mnt/data/datasets/CREMA-D/processed_dataset/train/visual/DIS/1001_IEO_DIS_HI.jpg"
+    file_path = "/home/ankit.shaw/workspace/S-CMRL/data/CREMA-D/processed_dataset/train/visual/DIS/1001_IEO_DIS_HI.jpg"
     visual_context = PIL.Image.open(file_path).convert("RGB")
 
     # 1) 把图像转换为张量 (H, W, 3) -> (3, H, W) -> (1, 3, H, W)
@@ -63,7 +63,7 @@ for snr in snr_list:
     import librosa.display
 
     # 1. 设置音频路径、以及所需的SNR
-    audio_path = "/mnt/data/datasets/CREMA-D/processed_dataset/train/audio/DIS/1001_IEO_DIS_HI.wav"
+    audio_path = "/home/ankit.shaw/workspace/S-CMRL/data/CREMA-D/processed_dataset/train/audio/DIS/1001_IEO_DIS_HI.wav"
 
     # 2. 使用librosa加载音频数据
     y, sr = librosa.load(audio_path, sr=None)

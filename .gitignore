@@ -4,3 +4,4 @@ model/pretrained/
 data/*/*_pretrained_feature/*feature*
 split_cifar10av.py
 */*.log
+data/CREMA-D/
